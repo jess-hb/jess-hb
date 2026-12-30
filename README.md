@@ -4,7 +4,7 @@
 
 Estudio Actuaría y me interesa aplicar el análisis cuantitativo a problemas reales de negocio, especialmente en banca, gestión de riesgos, estrategia y mejora de procesos.
 
-## Proyectos seleccionados
+## Proyectos 
 
 | Proyecto | Aplicación | Herramientas / metodología |
 |---|---|---|
@@ -25,4 +25,4 @@ Estudio Actuaría y me interesa aplicar el análisis cuantitativo a problemas re
 
 McKinsey Forward Program · Matemáticas financieras con Python (Actuarios por México).
 
-Los proyectos académicos colaborativos se identifican como tales en sus repositorios. Los resultados corresponden a ejercicios con fines educativos y no a recomendaciones de inversión ni decisiones financieras reales.
+Los proyectos son académicos. Los resultados corresponden a ejercicios con fines educativos y no a recomendaciones de inversión ni decisiones financieras reales.
